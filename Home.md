@@ -12,4 +12,6 @@ Notes on creation of the package.
 
 `check()`
 
+`document()`
+
 `use_*_licence()`

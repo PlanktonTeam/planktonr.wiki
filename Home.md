@@ -1,6 +1,6 @@
 Welcome to the planktonr wiki!
 
-Notes on creation of the package.
+## Notes on creation of the package.
 
 `create_package()`    
 `use_git()`    
@@ -17,7 +17,7 @@ Notes on creation of the package.
 `devtools::build_readme()`    
 
 `usethis::use_vignette("my-vignette")` # To create your first vignette    
-`usethis::use_pkgdown() # Run once to configure your package to use pkgdown    
+`usethis::use_pkgdown()` # Run once to configure your package to use pkgdown    
 
 `use_lifecycle_badge("Experimental")`    
 `usethis::use_github_action_check_standard()`    

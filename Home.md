@@ -21,6 +21,6 @@ Welcome to the planktonr wiki!
 
 `use_lifecycle_badge("Experimental")`    
 `usethis::use_github_action_check_standard()`    
-
+`usethis::use_coverage(type = c("codecov"))`   
 `devtools::build_readme()` # Update the readme    
 `pkgdown::build_site()` # Use pkgdown to update your website    
